@@ -9,8 +9,8 @@ namespace ConsoleAppTest
         static readonly MenuOption[] menuOptions = {
             new MenuOption("Számok listázása", ListNumbers),
             new MenuOption("Szám hozzáadása", AddNumber),
-            new MenuOption("Legnagyobb szám", () => { Console.WriteLine($"Legnagyobb szám: {numbersList.Min()}"); }),
-            new MenuOption("Legkisebb szám", () => { Console.WriteLine($"Legkisebb szám: {numbersList.Max()}"); }),
+            new MenuOption("Legnagyobb szám", () => { Console.WriteLine($"Legnagyobb szám: {numbersList.Max()}"); }),
+            new MenuOption("Legkisebb szám", () => { Console.WriteLine($"Legkisebb szám: {numbersList.Min()}"); }),
             new MenuOption("Szám törlése", DeleteNumber),
             new MenuOption("Kilépés", () => { Environment.Exit(0); })
         };
